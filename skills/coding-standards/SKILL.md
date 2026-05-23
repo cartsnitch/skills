@@ -56,7 +56,7 @@ CartSnitch CI uses **CalVer** (`YYYY.MM.DD[.N]`) for image tags. The CI also pub
 
 ## Container images
 
-Push to `ghcr.io/cartsnitch/<service>` only. Never Docker Hub for first-party images.
+Push to `git.farh.net/cartsnitch/<service>` only. Never Docker Hub for first-party images.
 
 ## Task decomposition (for delegators)
 
